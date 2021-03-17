@@ -1,3 +1,4 @@
 # Weekly sprint summaries
 
 * [Sprint 1](https://github.com/Alvaro2112/Money_run/wiki/Sprint-1#summary-of-week-1-sprint)
+* [Sprint 2](https://github.com/Alvaro2112/Money_run/wiki/Sprint-2#summary-of-week-2-sprint)
