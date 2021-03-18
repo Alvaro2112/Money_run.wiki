@@ -10,9 +10,6 @@ This week I worked on the interface to join existing games, I created a scrollin
 This week I worked on adding some tests related to the implementation of permissions in week 1. I set up a Cloud Firestore database, which took less time than expected. I tried adding a basic instance of code that adds something to the database from the application and then test it with instrumented tests. I did not go into details and had many problems along the way.
 
 
-## Stefan
-This week I have been working on testing the display of the player profile, it should display all the attributes of the player once it has a profile and a message saying the player profile has not been created yet or is not present in the database. Different tests were made to see if clicking the display profile button works: when clicked the player profile activity should be displayed( checks if right thigs display on a valid player and on a non valid one). Furthermore, I added a class Game that is just a draft representation of what our Game instance should look like, it has a few fields where the player list being currently the most important one, I also added a draft class Riddle and added a list of riddles in the Game class for later purpose.
-
 
 ## Gauthier
 
@@ -24,3 +21,6 @@ I also added more tests to what I had done in Week 1.
 
 This week I had planned on finishing and merging what I had done on the Sign Up interface and on the database aspects. On the Sign-Up, I intended it to be rather quick with just adding some tests and merging it. I initially tried to test the authentication with the firebase emulator but didn't succeed in that, so after a couple of hours, I gave up for now and just tested it the best way I could using the true authentication service. I added a couple of features, notably a more refined input checker and error display. A weird Android studio and virtual bug also took me a few hours to fix. And what also didn't go at all according to plan was the merging where I encountered a huge deal of errors which took me quite some time to fix.
 As a result, I not only far exceeded the 3 hours I thought this would take but the 8 hours as well. Thus the database aspect is not ready to be merged.
+
+## Stefan
+This week I have been working on testing the display of the player profile, it should display all the attributes of the player once it has a profile and a message saying the player profile has not been created yet or is not present in the database. Different tests were made to see if clicking the display profile button works: when clicked the player profile activity should be displayed( checks if right thigs display on a valid player and on a non valid one). Furthermore, I added a class Game that is just a draft representation of what our Game instance should look like, it has a few fields where the player list being currently the most important one, I also added a draft class Riddle and added a list of riddles in the Game class for later purpose.
