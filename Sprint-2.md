@@ -10,6 +10,10 @@ This week I worked on the interface to join existing games, I created a scrollin
 This week I worked on adding some tests related to the implementation of permissions in week 1. I set up a Cloud Firestore database, which took less time than expected. I tried adding a basic instance of code that adds something to the database from the application and then test it with instrumented tests. I did not go into details and had many problems along the way.
 
 
+##Stefan
+This week I have been working on testing the display of the player profile, it should display all the attributes of the player once it has a profile and a message saying the player profile has not been created yet or is not present in the database. Different tests were made to see if clicking the display profile button works: when clicked the player profile activity should be displayed( checks if right thigs display on a valid player and on a non valid one). Furthermore, I added a class Game that is just a draft representation of what our Game instance should look like, it has a few fields where the player list being currently the most important one, I also added a draft class Riddle and added a list of riddles in the Game class for later purpose.
+
+
 ## Gauthier
 
 This week I worked on creating the map and all the functions I could think about for it (adding markers, getting the player location, etc..). I also wrote tests for this, unfortunately, I couldn't run the tests as I have still not gotten the android maps API key from google...
