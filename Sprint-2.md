@@ -8,3 +8,8 @@ This week I worked on the interface to join existing games, I created a scrollin
 
 This week I had planned on finishing and merging what I had done on the Sign Up interface and on the database aspects. On the Sign-Up I intended it to be rather quick with just adding some tests and merging it. I initially tried to test the authentication with the firebase emulator but didn't succeeded in that, so after a couple hours I gave up for now and just tested it the best way I could using the true authentication service. I added a couple feature, notably a more refined input checker and error display. A weird Android studio and virtual bug also took me a few hours to fix. And what also didn't go at all according to plan was the merging where I encountered a huge deal of errors which took me quite some time to fix.
 As a result I not only far exceeded the 3 hours I thought this would take but the 8 hours as well. Thus the database aspect is not ready to be merged.
+
+
+## Gauthier
+This week I worked on creating the map and all the functions I could think about for it (adding markers, getting the player location etc..). I also wrote tests for this, unfortunately I couldn't run the tests as I have still not gotten the android maps APi key from google...
+I also added more tests to what I had done in Week 1. 
