@@ -9,5 +9,8 @@ I implemented the main menu interface where the user will be able to start a gam
 This week, I added a class that implements a permission requester for the user. I also added some instrumented tests related to this class. I took me a lot of time to figure out how to add these tests and code coverage still do not reach the threshold. I was not able to link the authentication service to the database because the code was not yet merged with the master branch.
 
 ## Gauthier
-I implemented the login interface where the user will input its login and passowrd, he can also go to a signup page from there. The testing took took a lot of time since testing activties was new for me.
+I implemented the login interface where the user will input its login and password, he can also go to a signup page from there. The testing took took a lot of time since testing activities was new for me.
+
+## Stefan
+This week I created a first draft class Player that will later on be revisited, but should represent a user playing the game. I also created an interface for the player profile where all the attributes of the player are present, for now there is not much only name address, game played and number of died games but all this should be revisited and reevaluated it is only a first taste of what a player class should look like.
 
