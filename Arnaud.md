@@ -1,0 +1,1 @@
+This week I worked on adding some tests related to the implementation of permissions in week 1. I set up a Cloud Firestore database, which took less time than expected. I tried adding a basic instance of code that adds something to the database from the application and then test it with instrumented tests. I did not go into details and had many problems along the way.
