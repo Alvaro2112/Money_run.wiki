@@ -11,6 +11,9 @@ This week, I added a class that implements a permission requester for the user. 
 ## Gauthier
 I implemented the login interface where the user will input its login and password, he can also go to a signup page from there. The testing took a lot of time since testing activities was new for me.
 
+## Rafael
+This week I started working on the google authentication service and got it working, but due to starting the work late in the week, I was not able to merge it in time for the demo.
+
 ## Stefan
 This week I created a first draft class Player that will, later on, be revisited, but should represent a user playing the game. I also created an interface for the player profile where all the attributes of the player are present, for now, there is not much only name address, game played, and the number of died games but all this should be revisited and reevaluated it is only a first taste of what a player class should look like.
 
