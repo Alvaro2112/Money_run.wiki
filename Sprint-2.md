@@ -29,3 +29,7 @@ This week I had planned on testing the google authentication class and then merg
 ## Stefan
 
 This week I have been working on testing the display of the player profile, it should display all the attributes of the player once it has a profile and a message saying the player profile has not been created yet or is not present in the database. Different tests were made to see if clicking the display profile button works: when clicked the player profile activity should be displayed (checks if right things display on a valid player and on a non-valid one). Furthermore, I added a class Game that is just a draft representation of what our Game instance should look like, it has a few fields where the player list is currently the most important one, I also added a draft class Riddle and added a list of riddles in the Game class for later purpose.
+
+## Summary
+This week we really improved on the team structure. We held both of our scrum meetings in accordance to what we had said and most importantly, we enforced the rule of no more PRs after wednesday night, which ensured that by thursday everythign was merged and we could have a working demo of the app.
+Otherwise it was a very frustrating week as many team members had troubles with testing their code in various ways.
