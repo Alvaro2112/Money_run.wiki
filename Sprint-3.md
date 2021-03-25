@@ -6,7 +6,7 @@ This week I worked on the logic and the interface behind the riddles the player 
 
 
 ## Arnaud
-This week I implemented a way to create a new instance of a game into the database, given some principal game attributes. When trying to join a game, the user can see a list of all current opened games. The implementation is working fine, but I still need to add test related to the work done this week as the basic implementation took some time.
+This week I implemented a way to create a new instance of a game into the database, given some principal game attributes. When trying to join a game, the user can see a list of all current opened games. The implementation is working fine, but I still need to add tests related to the work done this week as the basic implementation took some time.
 
 ## Stefan
 
