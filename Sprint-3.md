@@ -8,6 +8,8 @@ This week I worked on the logic and the interface behind the riddles the player 
 ## Arnaud
 This week I implemented a way to create a new instance of a game into the database, given some principal game attributes. When trying to join a game, the user can see a list of all current opened games. The implementation is working fine, but I still need to add tests related to the work done this week as the basic implementation took some time.
 
+## Johann
+This week I implemented the sign in logic and the finished the basic database proxy for players. The sign in went without any problem whatsoever and as such was completed in very little time. On the other hand, the database proxy was extremely laborious and solving testing problems and problems generally took a lot of time. Surprisingly, some of the problems I met while trying to implement it are still inexplicably there like for example some onCompleteListeners seems never to complete their tasks
 ## Stefan
 
 This week I have created an interface for registering the player after one has just signed in, that is after the check that the email and password are valid and putting them into the database a new window appears where the user can input his name address... on submit (and after checking the fields are all filled) the user should arrive in the game's main menu and have a player object associated to it identifiable in the database by his unique id that is generated on upon registering, now all this info can be view in the previously implemented profile page.
