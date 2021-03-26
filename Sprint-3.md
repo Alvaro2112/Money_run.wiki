@@ -13,6 +13,11 @@ This week I implemented the leaderboard interface, it took some time until I fou
 
 ## Johann
 This week I implemented the sign-in logic and finished the basic database proxy for players. The sign-in went without any problem whatsoever and as such was completed in very little time. On the other hand, the database proxy was extremely laborious, and solving testing problems and problems generally took a lot of time. Surprisingly, some of the problems I met while trying to implement it are still inexplicably there like for example some onCompleteListeners seems never to complete their tasks
+
+## Rafael
+This week I meant to work on the game lobby UI, whereby clicking on a game in the join game popup, you get transported to a lobby where you can see other players waiting and launch the game once there are enough players. The biggest problem I encountered was not realizing that in order to do this, we needed a multitude of dependencies which had not been coded yet. Therefore I started working on one of those which is being able to push all the critical game data to a database and get it back, I implemented a proxy to allow you to to this, as well as separating the Game class into two classes, notably Game and GameData which is a data structure for Game. I will have to start testing both classes next week as this week involved a lot of theoretical and conceptual work.
+
+
 ## Stefan
 
 This week I have created an interface for registering the player after one has just signed in, that is after the check that the email and password are valid and putting them into the database a new window appears where the user can input his name address... on submit (and after checking the fields are all filled) the user should arrive in the game's main menu and have a player object associated to it identifiable in the database by his unique id that is generated on upon registering, now all this info can be view in the previously implemented profile page.
