@@ -7,6 +7,7 @@ This week I worked on the logic and the interface behind the riddles the player 
 
 ## Arnaud
 This week I implemented a way to create a new instance of a game into the database, given some principal game attributes. When trying to join a game, the user can see a list of all currently opened games. The implementation is working fine, but I still need to add tests related to the work done this week as the basic implementation took some time.
+We did not thought into much details about tasks related to the database, which made us rethink the tasks we had to do for the week. Because my work was dependent of other tasks, we had to modify some tasks and this process made me loose some time, having to reorganize code. Next time, I will try to break my work into smaller tasks.
 
 ## Gauthier
 This week I implemented the leaderboard interface, it took some time until I found out about ListViews, testing also took some time as always. I then moved on to continue working on the map features, I have added functions that let us interact with it easily for example to add coins on it. I have tested it on my computer and the tests pass but on GitHub, they don't pass for some reason. I also spent some time refactoring small things in the menu
