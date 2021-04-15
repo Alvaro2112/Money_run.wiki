@@ -1,6 +1,6 @@
 # Summary of week 5 sprint
 
-##Alvaro
+## Alvaro
 
 During this Sprint I worked on many aspects of the project, first I moved most of the main menu buttons to the navigation view to offer a more clear view of the menu, this was not very difficult but it did require some investigation into how navigation view buttons work, they do not behave exactly like 'normal' buttons. After that I moved all the riddle logic to the map activity so that a question would be asked when a player catches a coin, this did not pose any issues and I completed it faster than I expected. Finally, I implemented a loading/splash screen that the user will see when waiting to join a game while some necessary functions are called, the tricky part here was to make this work with asynchronous tasks, most things that I would try would mean that the UI thread would get stuck and thus the loading screen would show only after the async functions where done. So in the end I decided to add the activity transition logic into the async threads and using a semaphore to select which thread should perform the activity switch (the last thread to finish). Overall I am quite satisfied with the work I did this week, although I did have a few issues I felt like I handled them better than the previous weeks.
 
