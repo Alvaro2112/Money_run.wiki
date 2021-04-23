@@ -16,7 +16,7 @@ Finally, I managed to refactor DatabaseProxy to avoid having too much methods in
 ## Gauthier
 This week I began by showing the current score of the player on the map, I then added folders to the project this took some time because I add some troubles with resolving conflicts. I then made some changes to the app's appearance by changing buttons, adding a background in the menu activity and added the coin icon to the map's markers, this took some time as I had more trouble than expected with dealing with drawables. I finally worked on displaying the list of players currently in the lobby on the lobby interface, I thought we had done more on the lobby and could do this in 4 hours but there was actually a lot more work to do, so for now I have done all of the UI and am working on a using the database to get the players.
 
-##Johann
+## Johann
 This week I finished randomly placing coins with some filter on the locations chosen. It took me a bit more time than I thought because of some refactoring with in which class the methods would be. I also worked on keeping the coins synced with the database. It took me about the estimated time to understand the previously done code in the relevant classes, implement what I wanted, debug and test it. What really was a problem this week was the merging conflicts because I had merge conflicts twice and the second ones are huge and I didn't have the time for this to be ready in this sprint
 
 ## Rafael
