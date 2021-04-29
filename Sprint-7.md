@@ -1,1 +1,4 @@
 # Summary of week 7 sprint
+
+## Arnaud
+This week, I implemented a game builder to ease the creation of games, as they began to have a large number of attributes. This task was orthogonal to any other tasks and was fairly easy, so no problems arose. I then implemented a main leaderboard to sort the n first players with highest overall scores. We had a disagreement about some classes named Leaderboard that meant different things to some of us, which led to confusion. At the end, I decided to create a new Leaderboard that had nothing to do with the previous implementations. I did not finish implementing tests, so I will need to continue this during next sprint.
