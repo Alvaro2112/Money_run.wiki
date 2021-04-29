@@ -1,1 +1,1 @@
-# Summary of week 6 sprint
+# Summary of week 7 sprint
