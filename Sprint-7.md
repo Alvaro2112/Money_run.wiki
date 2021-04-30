@@ -10,3 +10,6 @@ This week, I implemented a game builder to ease the creation of games, as they b
 
 ## Gauthier
 This week I worked on implementing an offline map so that our app has offline feature. I wrote an activity that downloads the map around the player's location and another one that takes this downloaded map and display it but  I could not finish this task because I didn't manage to test the downloaded map features. I expect to finish it early next week and move on to new tasks then.
+
+## Johann
+This week I first completed the task about keeping coins synchronized and then moved on to set up the database for offline uses. Most of the work was reading the documentation understand it and think about which part were to be used for our project. Coding was very minimal. Then problems arose. The first one took me a couple hours to fix which was adapting the tests to the changes. The problem I couldn't solve is Android Studio based. Some tests are not found and I checked that it was also the case (just for me) on master 
