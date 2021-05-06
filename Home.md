@@ -7,3 +7,4 @@
 * [Sprint 5](https://github.com/Alvaro2112/Money_run/wiki/Sprint-5#summary-of-week-5-sprint)
 * [Sprint 6](https://github.com/Alvaro2112/Money_run/wiki/Sprint-6#summary-of-week-6-sprint)
 * [Sprint 7](https://github.com/Alvaro2112/Money_run/wiki/Sprint-7#summary-of-week-7-sprint)
+* [Sprint 8](https://github.com/Alvaro2112/Money_run/wiki/Sprint-8#summary-of-week-8-sprint)
