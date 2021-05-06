@@ -1,3 +1,5 @@
 # Summary of week 8 sprint
 
 ## Alvaro
+
+This week I first worked on implementing a separate User and Player class. Before this, we had a Player class that would represent both a User and a Player in a specific game. Now these functionalities are separated, a User is persistent and represents a user of the app and a Player is only created when an instance of a Game is launched and is deleted when the game is deleted, it is also associated to the User that created it. This makes the whole code more modular and also avoids sending unnecessary data to the Database. This was not very complicated to do but took a lot of time since it implicated reworking the whole codebase. My second and last task involved implementing how the Host of a Game would Initialize a Game when launched. I made that only a host can launch a game and that as soon as the host launches a Game he and only he generates the coins to be placed on the map and then uploads them to the database for other to read. This was not very complicated, I faced some issues with the coin generating function but nothing major.
