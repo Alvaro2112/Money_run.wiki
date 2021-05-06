@@ -6,5 +6,5 @@ This week I first worked on implementing a separate User and Player class. Befor
 
 ## Arnaud
 
-This week I finished working on the leaderboard in the menu activity. Its main goal is to provide to the user a list of the best users, ranked by overall scores. I finished working on the design of the activity, the button from the main menu to be able to access to it, and some other cosmetics for example to overline the user if they are in the top players. I added tests related to the activity, which lead to no problems whatsoever.
+This week I finished working on the leaderboard in the menu activity. Its main goal is to provide to the user a list of the best users, ranked by overall scores. I finished working on the design of the activity, the button from the main menu to be able to access to it, and some other cosmetics for example to overline the user if they are in the top players. I added tests related to the activity, which did not lead to any problem whatsoever.
 My second task was to change how the ID of a game is defined in the database, to be able to link a game from its host in a smarter way. Even if this is a fairly simple task, I had to wait for the merge of some other task, which did not happen before Thursday evening. I will therefore need to continue this after the meeting.
