@@ -12,7 +12,7 @@ My second task was to change how the ID of a game is defined in the database, to
 ## Gauthier
 This week I wrapped up the task I had not done last week, which was the downloader of a mapbox map and an activity that shows the downloaded map. Then I moved on to changing the map test by making them use a listener that is called when the map has finished loading. This had the goal to speed up the test on Cirrus. I then implemented listeners on the map so that removing them locally removes them for other players.
 
-##Johann
+## Johann
 This week I finished my task from previous week and still spent many hours fixing some weird android problems and merge problems. Then I got on with my task for the week which is adding listeners for the methods that add data to the firebase database and thus eliminating thread.sleeps in corresponding tests.
 
 ## Rafael
