@@ -11,6 +11,10 @@ My second task was to change how the ID of a game is defined in the database, to
 
 ## Gauthier
 This week I wrapped up the task I had not done last week, which was the downloader of a mapbox map and an activity that shows the downloaded map. Then I moved on to changing the map test by making them use a listener that is called when the map has finished loading. This had the goal to speed up the test on Cirrus. I then implemented listeners on the map so that removing them locally removes them for other players.
+
+##Johann
+This week I finished my task from previous week and still spent many hours fixing some weird android problems and merge problems. Then I got on with my task for the week which is adding listeners for the methods that add data to the firebase database and thus eliminating thread.sleeps in corresponding tests.
+
 ## Rafael
 This week I implemented being able to delete a Lobby which you created. It was great to notice that this far into the project I was comfortable enough with the code that I knew straight away how I had to implement it and how to break it down into subtasks. An aspect I improved on past weeks is that this time I set clear testing breaks when I completed parts of the feature, and it was so much better than testing it all at the end. The major difficulty I encountered is the new distinction between User and Player which was made during this Sprint. Honestly, I think it's pretty useless and I don't see why we would change a system which already worked. This new distinction is supposed to be lighter on the DB but on the grand scale of things, it changes really little. I think it was a waste of time. This new distinction made me have to completely change certain aspects of the class when I merged with master, which added a solid 2 hours of work.
 The second task I had to work on was changing the UserId from an int to a String. I am still working on it because.... there is no way to know how many times this appears on the codebase or where it appears. It is by no means hard, just that I have not found an efficient way to dig up all the occurences.
