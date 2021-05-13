@@ -8,3 +8,6 @@ This week I worked on the backend of the weather widget. This was not a trivial 
 
 This week, I added a filter to the list of games. You can type any string in a field and find available games that contain the given string. I also implemented the fact that games that are too far away from the user are not displayed in the list of games. The implementation of functionalities went smoothly, but It took a huge amount of time to debug tests. Tests on Cirrus always failed because of Localisation problems, whereas tests on a local emulator worked fine. 
 I added an attribute to the User class that defines a list of friends. This will be useful for the following tasks, where the goal is to be able to see friends and join their games. I also added tests related to this part.
+
+## Gauthier
+This week I started by making the coin's value change in function of it's distance to the center of the game, I then added a leaderboard inside the game so that players can see each other scores. I had still 1 hour left so I fixed visual bugs inside the game lobby.
