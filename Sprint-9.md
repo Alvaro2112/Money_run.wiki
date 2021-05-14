@@ -12,5 +12,8 @@ I added an attribute to the User class that defines a list of friends. This will
 ## Gauthier
 This week I started by making the coin's value change in function of it's distance to the center of the game, I then added a leaderboard inside the game so that players can see each other scores. I had still 1 hour left so I fixed visual bugs inside the game lobby.
 
+## Johann
+This week, I wanted to adapt the codebase so that the testing would not pollute the database. For that I wanted to make the Database go offline. I ran into a lot of problems and couldn't have a satisfying result by the end of the sprint.
+
 ## Stefan
 This week I started by finishing last week's work, that is to make the non-hosts go to the map that the host launched, there was a bit of an issue with non-hosts not seeing coins that were present. Then I spent a huge amount of time trying to add a circle around the players that indicates the perimeter of the game, that is inside which the coins are generated, I thought this would be a fairly easy task since we should draw the circle at every update, and make it shrink by a certain factor, turns out this is way harder since the layering is not quite trivial to understand and once the circle appears the coins disappear, and shrink is not dynamic but stop the flow of execution and this took way for time then necessary, so maybe this nice to have feature will be discarded if I don't come up with a more trivial solution.
