@@ -6,8 +6,11 @@ This week I worked on the backend of the weather widget. This was not a trivial 
 
 ## Arnaud
 
-This week, I added a filter to the list of games. You can type any string in a field and find available games that contain the given string. I also implemented the fact that games that are too far away from the user are not displayed in the list of games. The implementation of functionalities went smoothly, but It took a huge amount of time to debug tests. Tests on Cirrus always failed because of Localisation problems, whereas tests on a local emulator worked fine. 
+This week, I added a filter to the list of games. You can type any string in a field and find available games that contain the given string. I also implemented the fact that games that are too far away from the user are not displayed in the list of games. The implementation of functionalities went smoothly, but It took a huge amount of time to debug tests. Tests on Cirrus always failed because of Localization problems, whereas tests on a local emulator worked fine. 
 I added an attribute to the User class that defines a list of friends. This will be useful for the following tasks, where the goal is to be able to see friends and join their games. I also added tests related to this part.
 
 ## Gauthier
 This week I started by making the coin's value change in function of it's distance to the center of the game, I then added a leaderboard inside the game so that players can see each other scores. I had still 1 hour left so I fixed visual bugs inside the game lobby.
+
+## Stefan
+This week I started by finishing last week's work, that is to make the non-hosts go to the map that the host launched, there was a bit of an issue with non-hosts not seeing coins that were present. Then I spent a huge amount of time trying to add a circle around the players that indicates the perimeter of the game, that is inside which the coins are generated, I thought this would be a fairly easy task since we should draw the circle at every update, and make it shrink by a certain factor, turns out this is way harder since the layering is not quite trivial to understand and once the circle appears the coins disappear, and shrink is not dynamic but stop the flow of execution and this took way for time then necessary, so maybe this nice to have feature will be discarded if I don't come up with amore trivial solution.
