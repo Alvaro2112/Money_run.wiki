@@ -6,3 +6,6 @@ This week I worked on two major tasks. First, I refactored the whole codebase to
 
 ## Arnaud
 This week I worked for some time on solving the problem related to the getLastLocation on Cirrus. I came up with an implementation that made the test finally work. I also created two new activities related to the friend list: An activity where every followed friends are displayed as a list, and a second activity where you can search users by their names and follow/unfollow them. This part took a bit more time than expected but I still managed to finish the task early and add some tests to check the overall implementation.
+
+## Gauthier
+This week I added the possibility to custom the game parameters such as how much time the game lasts for or the radius of the game, the UI part of it was easy but there were some problems on the database part which took some time to solve. In the end I did it in more time than I had originally planned for, but I had more free time this week so I also worked on finding and solving bugs. I had to tweak some things in the database for the main leaderboard to work which was good since I had not done in depth work with the database. 
