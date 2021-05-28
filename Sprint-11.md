@@ -1,3 +1,7 @@
+
+## Alvaro
+This week I worked on the location, I made it so that the location uses the GPS sensor instead of the wifi so that it also works in offline mode. This also makes the location more accurate. Next, I worked on the transitions between activities and fixed, added buttons to go back to the main menu when there were none, and disabled the back button for all activities.
+
 ## Gauthier
 This week I started to solve bugs that we caught last week, for example the remaining time not resetting after each game or the multiple coins showing their questions at the same time... I then went on to make sure that the offline mode worked as good as the offline mode, this took a lot of time as there was a lot of testing to do.
 
