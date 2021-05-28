@@ -10,5 +10,9 @@ This week I started to solve bugs that we caught last week, for example, the rem
 ## Johann
 This week I first merged my task from the previous week which took a bit more time than expected because of some unplanned cirrus errors. Then I added some more detailed explanation to the user in case of refused authentication from Firebase. Lastly, I added a listener that detects when disconnected from the Firebase database and displays a toast to the user.
 
+## Rafael
+This week I did a lot of different things. I finally pushed a PR that had a dependency on an abstracted LocationService (as in, we finally made the abstraction this week, so I could use it on my code and push the PR). Then I removed useless attributes such as: address, animal and color from the User creation process and I updated the profile Activity to better represent this. Finally I created a small information dialogue box with some simple and arguably trivial instructions on how to play the game, meant for any lost souls who have no idea. 
+On a last note, I know it technically doesnt count for the sprint, cause I did this after lunch on friday, but I made a whole animated splashscreen that you see when you first open the app, that I think looks pretty sick.
+
 ## Stefan
 This week I focused first on making the circle shrink in time rather than shrinking each time a coin is removed from the map. I also continued testing the app in-depth and found a few bugs that some of us fixed ( location not updating when we move, the remaining time to play not being the same for everyone to name a few).
