@@ -1,1 +1,2 @@
 ## Stefan
+This week I focused first on making the circle shrink in time rather than shrinking each time a coin is removed from the map. I also continued testing the app in depth and found a few bugs that some of us fixed ( location not updating when we move, the remaining time to play not being the same for everyone to name a few) .
