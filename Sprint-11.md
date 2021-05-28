@@ -1,5 +1,5 @@
 
-# Summary of week 10 sprint
+# Summary of week 11 sprint
 
 ## Alvaro
 This week I worked on the location, I made the location uses the GPS sensor instead of the wifi so that it also works in offline mode. This also makes the location more accurate. Next, I worked on the transitions between activities, added buttons to go back to the main menu when there were none, and disabled the back button for all activities. In the process of doing these tasks, I also managed to solve some bugs, refactor code, remove unused code, and add documentation to undocumented functions.
