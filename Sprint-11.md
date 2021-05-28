@@ -7,5 +7,8 @@ This week I worked on the location, I made the location uses the GPS sensor inst
 ## Gauthier
 This week I started to solve bugs that we caught last week, for example, the remaining time not resetting after each game or the multiple coins showing their questions at the same time... I then went on to make sure that the offline mode worked as well as the offline mode, this took a lot of time as there was a lot of testing to do.
 
+## Johann
+This week I first merged my task from the previous week which took a bit more time than expected because of some unplanned cirrus errors. Then I added some more detailed explanation to the user in case of refused authentication from Firebase. Lastly, I added a listener that detects when deconnected from the Firebase database and displays a toast to the user.
+
 ## Stefan
 This week I focused first on making the circle shrink in time rather than shrinking each time a coin is removed from the map. I also continued testing the app in-depth and found a few bugs that some of us fixed ( location not updating when we move, the remaining time to play not being the same for everyone to name a few).
